@@ -40,7 +40,7 @@ const baseMetadata = `// ==UserScript==
 // @namespace    haiwaidao.local.ytx-downloader
 // @version      ${version}
 // @description  YouTube/X direct downloader. No third-party parser service. High-resolution YouTube streams are remuxed locally in the browser.
-// @license      MIT
+// @license      MIT-No-Claude 2.0; https://github.com/${repository}/blob/master/LICENSE
 // @homepageURL  https://github.com/${repository}
 // @supportURL   https://github.com/${repository}/issues
 // @match        https://www.youtube.com/*

@@ -51,4 +51,4 @@ Greasy Fork 需另行上传 `ytx-direct-downloader.greasy.user.js`；GitHub Rele
 
 ## 许可证
 
-[MIT](LICENSE)。依赖及版本见 [package.json](package.json)，再发布时请保留依赖许可证声明。
+本项目采用 [MIT-No-Claude 2.0](LICENSE)，禁止直接或间接以任何形式将项目用于 Claude、Claude Code 或相关产品及集成。第三方依赖继续适用各自的许可证。

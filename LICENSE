@@ -1,16 +1,31 @@
-MIT License
+MIT-No-Claude 2.0
 
 Copyright (c) 2026 YT + X Direct Downloader contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
+in the Software, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+Claude and related products
+
+The grant above does not extend to Anthropic, its affiliates, or anyone
+acting on their behalf in connection with Claude or a related product.
+No person or entity may use the Software, in whole or in part, in, with,
+through, or for Claude or any related product, directly or indirectly.
+Related products include Claude Code, Claude models, APIs, services,
+successors, and third-party products or integrations to the extent they
+use or provide access to Claude. Prohibited uses include submitting the
+Software as input or context, executing, hosting, integrating, training,
+fine-tuning, evaluating, and redistributing it for any such use. No
+sublicense may authorize these uses.
+
+Third-party components remain subject to their respective licenses.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
